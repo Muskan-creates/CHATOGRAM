@@ -1,0 +1,18 @@
+<html>
+    <head>
+        <title>edit</title>
+        <link rel="stylesheet" href="/edit.css">
+    </head>
+    <body>
+        <div class="container">
+        <h1>here you can edit your message</h1>
+        <form method="POST" action="/submit/<%=find._id%>?_method=PUT">
+            <h3>id:<%=find._id%></h3>
+            <input type="text" name="username" value="<%=find.to%>" readonly>
+            <input type="text" name="message" value="<%=find.msg%>">
+            <br><br>
+            <button class="btn">submit</button>
+        </form>
+    </div>
+    </body>
+</html>

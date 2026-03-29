@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>chat</title>
+        <link rel="stylesheet" href="/chats.css">
+    </head>
+    <body>
+        <br>
+        <h1>here are your all chats!</h1>
+        <form method="get" action="/addnewchat">
+            <button class="btn">add new chat</button>
+        </form>
+        <div class="container">
+           <% for(let chat of chats){ %>
+           <div class="card" style="width:18rem">
+               <img src="https://cdn-icons-png.flaticon.com/512/149/149071.png" class="avatar">
+
+               <div class="card-body">
+                   <h2>from: <%=chat.from%></h2>
+                   <h2>to: <%=chat.to%></h2>
+
+                   <div class="msg">
+                      <h2>msg: <%=chat.msg%></h2>
+                    </div>
+                    
+                   <h2><%= chat.created_at.toLocaleString() %></h2>
+
+                    <form method="get" action="/edit/<%=chat._id%>">
+                        <button class="btn">edit</button>
+                    </form>
+                    <form method="post" action="/delete/<%=chat._id%>?_method=DELETE" onsubmit="return confirm('Are you sure?')">
+                        <button class="btn">delete</button>
+                    </form>
+                </div>
+            </div>
+            <% } %>
+        </div>
+    </body>
+</html>

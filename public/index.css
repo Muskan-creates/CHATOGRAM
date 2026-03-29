@@ -1,0 +1,29 @@
+body {
+    background-color:#121212;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;   
+    align-items: center;    
+}
+
+.container {
+    text-align: center;
+}
+
+h1{
+    color: #FFFFFF;
+    font-weight: 500;
+    font-family:'Poppins', sans-serif;
+}
+
+.btn{
+    border-radius:4px;
+    font-size:16px;
+    cursor:pointer;
+    justify-content: center;
+    background-color:maroon;
+    color:white;
+    margin-top:2px;
+    border-color: #FFFFFF;
+}
